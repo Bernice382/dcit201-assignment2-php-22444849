@@ -1,0 +1,33 @@
+STUDENT ACADEMIC RECORD
+=======================
+Student ID: 22444849
+Student Name: Bernice Ganyo
+
+ADDING SCORES
+bool(true)
+bool(true)
+bool(true)
+
+INVALID TESTS
+Score above 100: bool(false)
+Duplicate course: bool(false)
+Bad course code: bool(false)
+
+RESULTS
+Course Count: 3
+Average: 76
+
+GRADES
+DCIT 201: A
+DCIT 202: B+
+DCIT 203: C+
+DCIT 204: N/A
+
+EMPTY NAME TEST
+Rejected: Name cannot be empty.
+
+PRIVATE SCORES TEST
+Rejected: Scores cannot be accessed from outside.
+
+READONLY STUDENT ID TEST
+Rejected: Student ID cannot be changed.
